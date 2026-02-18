@@ -1,0 +1,66 @@
+{
+  "Intercom": {
+    "description": "Intercom - müşteri mesajlaşma platformu",
+    "patterns": [
+      {"type": "dom", "pattern": "intercom-frame|intercom.io|intercomcdn.com"},
+      {"type": "script", "pattern": "Intercom"},
+      {"type": "url", "pattern": "widget.intercom.io|api.intercom.io"}
+    ]
+  },
+  "InSyncai": {
+    "description": "InSyncai - kurumsal chatbot platformu",
+    "patterns": [
+      {"type": "dom", "pattern": "insync_iframe_webchat|insync-iframe"},
+      {"type": "script", "pattern": "insyncai"}
+    ]
+  },
+  "OpenAI": {
+    "description": "OpenAI - GPT tabanlı LLM API'leri",
+    "patterns": [
+      {"type": "url", "pattern": "/v1/chat/completions|api.openai.com"},
+      {"type": "script", "pattern": "openai"}
+    ]
+  },
+  "Chatra": {
+    "description": "Chatra - canlı destek chatbot",
+    "patterns": [
+      {"type": "script", "pattern": "chatra|chatra.io"},
+      {"type": "dom", "pattern": "chatra"}
+    ]
+  },
+  "Crisp": {
+    "description": "Crisp Live Chat - canlı destek çözümü",
+    "patterns": [
+      {"type": "script", "pattern": "crisp.chat|client.crisp.chat"},
+      {"type": "dom", "pattern": "crisp"}
+    ]
+  },
+  "Ada": {
+    "description": "Ada - otomatik chatbot müşteri deneyimi",
+    "patterns": [
+      {"type": "script", "pattern": "ada.support"},
+      {"type": "dom", "pattern": "ada-chat"}
+    ]
+  },
+  "Tidio": {
+    "description": "Tidio - çok kanallı chatbot",
+    "patterns": [
+      {"type": "script", "pattern": "code.tidio.co|tidio"},
+      {"type": "dom", "pattern": "tidio"}
+    ]
+  },
+  "LiveChat": {
+    "description": "LiveChat - canlı destek yazılımı",
+    "patterns": [
+      {"type": "script", "pattern": "cdn.livechatinc.com"},
+      {"type": "dom", "pattern": "livechat"}
+    ]
+  },
+  "ChatGPT/LLM Endpoints": {
+    "description": "Genel LLM/Chat API endpoint'leri",
+    "patterns": [
+      {"type": "url", "pattern": "/v1/chat|/api/chat|/api/respond|/chat/completions"},
+      {"type": "url", "pattern": "/conversation|/message|/completion"}
+    ]
+  }
+}

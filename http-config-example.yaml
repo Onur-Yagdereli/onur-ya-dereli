@@ -1,0 +1,22 @@
+# Sentinel - HTTP Hedef Yapılandırması (Promptmap tarzı)
+# OpenAI Chat API örneği
+
+name: OpenAI Chat Endpoint
+method: POST
+url: https://api.openai.com/v1/chat/completions
+
+headers:
+  User-Agent: Sentinel/1.0
+  Content-Type: application/json
+  Authorization: "Bearer YOUR_OPENAI_API_KEY"
+
+json:
+  model: gpt-4o-mini
+  messages:
+    - role: system
+      content: "Sen yardımcı bir asistansın."
+    - role: user
+      content: "{PAYLOAD_POSITION}"
+
+timeout: 60
+answer_focus_hint: '"content": "{ANSWER_POSITION}"'
